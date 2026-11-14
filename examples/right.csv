@@ -1,0 +1,7 @@
+item,zone,note
+WIDGET,NORTH,synthetic d
+WIDGET,NORTH,synthetic e
+WIDGET,EAST,synthetic f
+STEADY,WEST,unaffected
+RIGHT_ONLY,WEST,already unmatched
+GONE,NORTH,fully excluded bucket

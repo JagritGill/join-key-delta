@@ -1,0 +1,7 @@
+sku,region,note
+WIDGET,NORTH,synthetic a
+WIDGET,NORTH,synthetic b
+WIDGET,SOUTH,synthetic c
+STEADY,WEST,unaffected
+LEFT_ONLY,WEST,already unmatched
+GONE,SOUTH,fully excluded bucket
